@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://clhalm5awjxsf"]
+
+[ext_resource type="PackedScene" uid="uid://buqowc2j1imm1" path="res://Standing Idle.fbx" id="1_bt341"]
+
+[node name="Standing Idle" instance=ExtResource("1_bt341")]

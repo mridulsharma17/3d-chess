@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bkmobcutvfvnq"]
+
+[ext_resource type="PackedScene" uid="uid://d0vaupuq8vw4o" path="res://queen3.fbx" id="1_peg41"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_agokc"]
+radius = 0.00334906
+height = 0.0253592
+
+[node name="queen3" instance=ExtResource("1_peg41")]
+transform = Transform3D(98.766, 0, 0, 0, 67.659, 0, 0, 0, 95.0304, 0.21247, 0.876752, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="3"]
+shape = SubResource("CapsuleShape3D_agokc")
